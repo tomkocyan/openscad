@@ -33,6 +33,16 @@ A customizable keychain with:
 - Parametric eyelet (keyring hole) positioning
 - Export-ready for 3D printing
 
+### Coffee Stand
+A stand for coffee accessories. Dimensions and placement limits are in `3D Print/coffee_stand.md`.
+- Serious version: `3D Print/coffee_stand.scad`
+- Funky coffee-bean version: `3D Print/coffee_stand_funky.scad`
+- Lelit version for Bianca V3 and Eureka: `3D Print/coffee_stand_lelit.scad`
+- Fits in a 105 mm gap between the coffee machine and the knock box
+- Length is limited by the Bambu Lab X2D bed, 256 mm with the main nozzle
+- Front to back: distributor, dosing ring on edge, tamper, then brush and needle distributor
+- Holds a tamper, distributor, dosing ring, brush, and needle distributor
+
 ## Usage
 
 1. Open the `.scad` file in OpenSCAD

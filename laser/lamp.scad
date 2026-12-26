@@ -23,7 +23,7 @@ profile_curve = "aproximace"; // [usecky, interpolace, spline, monotonni, aproxi
 profile_steps = 48; // [8:1:120]
 
 // Hloubka žebra v mm. Jestli po poloměru nebo kolmo na profil, volí se pod tím.
-rib_depth = 20; // [6:1:40]
+rib_depth = 10; // [6:1:40]
 
 // vodorovne = stejný úbytek poloměru. kolmo = stejná šířka napříč pásem.
 rib_measure = "kolmo"; // [vodorovne, kolmo]
@@ -62,7 +62,7 @@ mark_centers = true;
 /* [Hidden] */
 // [výška, vnější poloměr] odspodu. Customizer seznamy přepisuje, proto je profil skrytý.
 profile = [
-    [0, 50],
+    [0, 20],
     [20, 70],
     [50, 100],
     [80, 60],
@@ -74,9 +74,9 @@ profile = [
 // V poli ji nech jako ring_width a číslo napiš jen tam, kde má být jiná.
 ring_width = 18;
 centers = [
-    [20, 14, true, ring_width],
-    [30, 14, false, ring_width],
-    [100, 14, false, ring_width]
+    [20, 4, true, ring_width],
+    [30, 4, false, ring_width],
+    [100, 4, false, ring_width]
 ];
 
 center_count = len(centers);
