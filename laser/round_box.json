@@ -1,0 +1,10 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "diameter": "60",
+            "heart": "false",
+            "height": "49"
+        }
+    }
+}

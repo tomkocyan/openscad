@@ -10,6 +10,13 @@ An open plywood box (no lid) with finger joints:
 - Flat layout exports to DXF or SVG for the laser
 - Turn the flat layout off to preview the assembled box
 
+### Round box
+A round plywood box with a bendable living-hinge wall:
+- File: `laser/round_box.scad`
+- Diameter and wall height are parameters
+- The wave pattern repeats around the wall and along the height
+- Flat layout exports to DXF or SVG for the laser
+
 ## Current Models
 
 ### 10 CZK Coin
@@ -42,6 +49,13 @@ A stand for coffee accessories. Dimensions and placement limits are in `3D Print
 - Length is limited by the Bambu Lab X2D bed, 256 mm with the main nozzle
 - Front to back: distributor, dosing ring on edge, tamper, then brush and needle distributor
 - Holds a tamper, distributor, dosing ring, brush, and needle distributor
+
+### AlgoLaser Feet
+Adjustable riser feet for the AlgoLaser Alpha MK2. Assembly and print notes are in `3D Print/algolaser_feet.md`.
+- File: `3D Print/algolaser_feet.scad`
+- Fits the original M6 foot studs
+- Two parts: a sleeve and a screw with a wide adjusting thread
+- Print 4 of each part in PETG
 
 ## Usage
 
